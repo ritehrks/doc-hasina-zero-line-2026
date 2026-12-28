@@ -7,7 +7,7 @@
 
 ## Pipeline Status
 - [x] **Gate 1:** Multi-agent case research & Central Mystery Question (`docs/01_research.md`)
-- [ ] **Gate 2:** Continuous Hindi storytelling script & 70–110 scene high-motion storyboard (`docs/02_storyboard.json`)
+- [x] **Gate 2:** Continuous 9m 03s Hindi storytelling script (1,497 words) & 96-scene high-motion storyboard (`docs/02_storyboard.json`)
 - [ ] **Gate 3:** Verified Dec 28 news photos, video clips, credits & Photo Grounding QA (`assets/manifest.json`, `docs/credits.md`)
 - [ ] **Gate 4:** Hindi voiceover, 6-cue Lyria music score, tactile SFX & timeline sync (`public/audio/*`, `src/data/timeline.ts`)
 - [ ] **Gate 5:** Modular Remotion v4 build & Live-Motion QA (`src/*`)
