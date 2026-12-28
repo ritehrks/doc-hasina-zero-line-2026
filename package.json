@@ -1,0 +1,27 @@
+{
+  "name": "doc-hasina-zero-line-2026",
+  "version": "1.0.0",
+  "private": true,
+  "description": "9-minute 16:9 2D Hindi investigative documentary (Remotion v4, 60fps) on the Dec 28, 2026 Sheikh Hasina Petrapole-Benapole Zero Line border standoff.",
+  "scripts": {
+    "dev": "remotion studio src/index.ts",
+    "render": "remotion render src/index.ts ZeroLineDocumentary out/doc-hasina-zero-line-2026.mp4 --codec=h264 --crf=18 --fps=60",
+    "render:preview": "remotion render src/index.ts ZeroLineDocumentary out/preview_30s.mp4 --frames=0-1800 --codec=h264",
+    "typecheck": "tsc --noEmit",
+    "verify": "python3 scripts/verify_project.py"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.242",
+    "@remotion/google-fonts": "4.0.242",
+    "@remotion/media": "4.0.242",
+    "@remotion/noise": "4.0.242",
+    "@remotion/paths": "4.0.242",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "4.0.242"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "typescript": "^5.7.2"
+  }
+}
