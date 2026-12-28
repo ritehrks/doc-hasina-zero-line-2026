@@ -1,23 +1,12 @@
 import React from 'react';
 import { AbsoluteFill, Sequence, interpolate, staticFile } from 'remotion';
 import { Audio } from '@remotion/media';
-import { FEATURED_CLIP_WINDOWS, TOTAL_DURATION_FRAMES } from './data/timeline';
-import sfxData from './data/sfx_cues.json';
+import { FEATURED_CLIP_WINDOWS, SFX_CUES, TOTAL_DURATION_FRAMES } from './data/timeline';
 import { Seg01 } from './segments/Seg01';
 import { Seg02 } from './segments/Seg02';
 import { Seg03 } from './segments/Seg03';
 import { Seg04 } from './segments/Seg04';
 import { COLORS } from './theme/tokens';
-
-interface SfxCue {
-  sceneId: string;
-  sfx: string;
-  frame: number;
-  volume: number;
-  playbackRate: number;
-}
-
-const SFX_CUES: SfxCue[] = (sfxData as { cues: SfxCue[] }).cues;
 
 export const Documentary: React.FC = () => {
   const musicVolume = (f: number) => {
@@ -47,11 +36,7 @@ export const Documentary: React.FC = () => {
       <Audio src={staticFile('audio/music_score.mp3')} volume={musicVolume} />
       {SFX_CUES.map((cue, idx) => (
         <Sequence key={`${cue.sceneId}-${idx}`} from={cue.frame} durationInFrames={60}>
-          <Audio
-            src={staticFile(`audio/sfx/${cue.sfx}.wav`)}
-            volume={cue.volume}
-            playbackRate={cue.playbackRate}
-          />
+          <Audio src={staticFile(`audio/sfx/${cue.sfx}.wav`)} volume={cue.volume} playbackRate={cue.playbackRate} />
         </Sequence>
       ))}
     </AbsoluteFill>
